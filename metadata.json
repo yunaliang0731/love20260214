@@ -1,0 +1,7 @@
+{
+  "name": "致并肩同行的你",
+  "description": "一份专属的情人节礼物，记录从吉大到未来的点滴岁月，爱与理想同在。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
